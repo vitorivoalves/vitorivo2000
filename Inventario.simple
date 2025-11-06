@@ -1,0 +1,27 @@
+PRINT "--- Sistema de Inventário Simples ---"
+
+VAR macas = 50
+VAR laranjas = 70
+
+PRINT "Inventário Inicial (Maçãs):"
+PRINT macas
+PRINT "Inventário Inicial (Laranjas):"
+PRINT laranjas
+
+PRINT "Total de frutas:"
+PRINT macas + laranjas
+
+PRINT "---"
+PRINT "Venda de 10 maçãs e 5 laranjas"
+VAR macas = macas - 10
+VAR laranjas = laranjas - 5
+
+PRINT "Novo Inventário (Maçãs):"
+PRINT macas
+PRINT "Novo Inventário (Laranjas):"
+PRINT laranjas
+
+PRINT "Novo total de frutas:"
+PRINT macas + laranjas
+
+PRINT "--- Fim do Programa ---"

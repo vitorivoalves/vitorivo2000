@@ -1,0 +1,16 @@
+PRINT "--- Iniciando Teste Básico ---"
+
+VAR nome = "Vitor"
+VAR lugar = "Mundo"
+
+PRINT "Olá,"
+PRINT nome
+PRINT "Bem-vindo ao"
+PRINT lugar
+PRINT "!"
+
+VAR ano = 2025
+PRINT "O ano é"
+PRINT ano
+
+PRINT "--- Teste Básico Concluído ---"

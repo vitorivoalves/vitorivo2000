@@ -1,0 +1,24 @@
+PRINT "--- Iniciando Teste de Matemática ---"
+
+VAR a = 100
+VAR b = 25
+VAR c = 5
+
+PRINT "a = 100, b = 25, c = 5"
+
+PRINT "Soma (a + b):"
+PRINT a + b
+
+PRINT "Subtração (a - 40):"
+PRINT a - 40
+
+PRINT "Multiplicação (b * c):"
+PRINT b * c
+
+PRINT "Divisão (a / c):"
+PRINT a / c
+
+PRINT "Teste de Zero (10 / 0) - (Irá falhar):"
+PRINT 10 / 0
+
+PRINT "Esta linha não será executada."

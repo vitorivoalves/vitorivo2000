@@ -1,0 +1,17 @@
+PRINT "--- Iniciando Teste de Memória ---"
+
+VAR status = "Iniciando"
+PRINT status
+
+VAR status = "Trabalhando"
+PRINT status
+
+VAR status = "Concluído!"
+PRINT status
+
+VAR numero = 10
+PRINT numero
+VAR numero = 50
+PRINT numero
+
+PRINT "--- Teste de Memória Concluído ---"

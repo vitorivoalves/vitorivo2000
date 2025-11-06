@@ -1,0 +1,49 @@
+LEIA-ME: Compilador Didático (SimpleLang)
+
+Este é um projeto didático em Python que implementa um Compilador Híbrido completo. Ele foi construído com o objetivo de ser simples e fácil de entender, focando nas fases clássicas da compilação.
+
+O sistema funciona em duas fases principais:
+1. Compilação: Um programa escrito na nossa linguagem (.simple) é lido, analisado (léxica e sintaticamente) e traduzido para um Bytecode personalizado (a nossa "linguagem de baixo nível").
+2. Execução: Uma Máquina Virtual (VM) separada (a nossa "CPU") é iniciada para ler e executar o Bytecode, instrução por instrução.
+
+
+Como Executar o Compilador
+
+Este projeto não requer bibliotecas externas, apenas o Python 3.x.
+
+1. Escreva o seu Código-Fonte
+
+Crie um arquivo de texto chamado "meu_programa.simple". A linguagem suporta as seguintes construções:
+
+Declaração de Variáveis:
+Use VAR para criar uma variável.
+Exemplo:
+VAR nome = "Vitor"
+VAR idade = 30
+
+Impressão no Console:
+Use PRINT para imprimir o valor de uma variável, uma string ou um número.
+Exemplo:
+PRINT "Olá"
+PRINT nome
+PRINT idade
+
+
+2. Execute o Compilador
+
+O main.py é o programa principal que executa o compilador e a VM.
+
+Para executar o arquivo padrão (meu_programa.simple), abra o seu terminal do VS Code e digite:
+
+py main.py
+
+(ou use "python main.py" se o comando "py" não funcionar)
+
+
+Estrutura dos Arquivos
+
+- main.py: O orquestrador. Lê o arquivo-fonte e gerencia o processo.
+- lexer.py: O Analisador Léxico. Transforma o código-fonte em "Tokens".
+- compiler.py: O Compilador. Transforma os "Tokens" em "Bytecode" (linguagem de baixo nível).
+- vm.py: A Máquina Virtual. A "CPU" que lê e executa o "Bytecode".
+- meu_programa.simple: O arquivo de código-fonte padrão.

@@ -1,0 +1,10 @@
+VAR a = 100
+VAR b = 50
+
+PRINT "--- Testes Matematicos ---"
+
+PRINT a + b
+PRINT a - b
+PRINT a * 2
+PRINT b / 10
+PRINT 1000 + 99
